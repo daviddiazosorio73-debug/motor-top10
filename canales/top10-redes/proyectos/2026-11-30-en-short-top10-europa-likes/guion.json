@@ -1,0 +1,131 @@
+{
+  "lang": "en",
+  "tipo": "short",
+  "top10_short": true,
+  "voz_fundador": true,
+  "edicion": "europa",
+  "fecha": "2026-11-30",
+  "tema": "Top 10 Europe · 2026-W48 · LIKES",
+  "color_marca": [
+    255,
+    45,
+    120
+  ],
+  "contenido_sintetico": true,
+  "miniatura": {
+    "linea1": "#1 LIKES",
+    "linea2": "EUROPE",
+    "etiqueta": "TOP 10 RS",
+    "imagen": "p1"
+  },
+  "seo": {
+    "titulo": "The most liked video in Europe this week 🏆 #shorts",
+    "descripcion": "The podium of the most liked videos in Europe this week.\n\nFull countdown, from 10 to 1: https://youtu.be/UqZtqtfYqEY\n\nData from the official YouTube API. Synthetic voice narration. #Top10RS #shorts",
+    "tags": [
+      "top 10",
+      "viral videos",
+      "youtube trends",
+      "shorts",
+      "top 10 social media"
+    ],
+    "hashtags": [
+      "Top10RS",
+      "shorts"
+    ],
+    "categoria_id": "24",
+    "privacidad": "private",
+    "publicar_en": "2026-11-30T06:00:00Z",
+    "lista_id": null,
+    "localizaciones": {
+      "pt": {
+        "title": "O vídeo mais curtido na Europa esta semana 🏆 #shorts",
+        "description": "O pódio dos vídeos mais curtidos na Europa esta semana. Contagem regressiva completa, de 10 a 1: https://youtu.be/UqZtqtfYqEY Dados da API oficial do YouTube. Narração com voz sintética. #Top10RS #shorts"
+      },
+      "ar": {
+        "title": "الفيديو الأكثر إعجابًا في أوروبا هذا الأسبوع 🏆 #shorts",
+        "description": "منصة الفيديوهات الأكثر إعجابًا في أوروبا هذا الأسبوع. العد التنازلي الكامل، من 10 إلى 1: https://youtu.be/UqZtqtfYqEY البيانات من واجهة برمجة التطبيقات الرسمية لـ YouTube. سرد صوتي اصطناعي. #Top10RS #shorts"
+      },
+      "zh-Hans": {
+        "title": "本周欧洲最受欢迎的视频🏆 #shorts",
+        "description": "本周欧洲点赞数最多的视频排行榜。完整倒数，从第 10 名到第 1 名：https://youtu.be/UqZtqtfYqEY数据来自官方 YouTube API。合成语音旁白。#Top10RS #shorts"
+      },
+      "ko": {
+        "title": "이번 주 유럽에서 가장 많은 '좋아요'를 받은 동영상 🏆 #shorts",
+        "description": "이번 주 유럽에서 가장 많은 '좋아요'를 받은 동영상 순위. 10위부터 1위까지 전체 순위: https://youtu.be/UqZtqtfYqEY 공식 YouTube API에서 제공하는 데이터입니다. 인공 음성 내레이션. #Top10RS #shorts"
+      }
+    }
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Which was the most liked video in Europe this week? Here is the podium. Watch until the end.",
+      "emocion": "gancho",
+      "video_id": "ZFEJNsik7kQ",
+      "solo_fondo": true,
+      "texto_pt": "Qual foi o vídeo mais curtido na Europa esta semana? Aqui está o pódio. Assista até o final.",
+      "texto_ar": "ما هو الفيديو الأكثر إعجابًا في أوروبا هذا الأسبوع؟ إليكم منصة التتويج. شاهد حتى النهاية.",
+      "texto_zh": "本周欧洲最受欢迎的视频是哪一个？这是前三名。请看到最后。",
+      "texto_ko": "이번 주 유럽에서 가장 많은 '좋아요'를 받은 동영상은 무엇이었을까요? 순위는 다음과 같습니다. 끝까지 시청하세요."
+    },
+    {
+      "id": "p3",
+      "texto": "In third place, ATTEMPTING TO FIX THE MISFIRING BUGATTI CHIRON, by Mat Armstrong MK2, with over 197 thousand likes.",
+      "emocion": "agil",
+      "video_id": "ONW_kK7b_ts",
+      "puesto": 3,
+      "creador": "Mat Armstrong MK2",
+      "cifra": 197562,
+      "categoria": "LIKES",
+      "texto_pt": "Em terceiro lugar, \"ATTEMPTING TO FIX THE MISFIRING BUGATTI CHIRON\", de Mat Armstrong MK2, com mais de 197 mil curtidas.",
+      "texto_ar": "في المركز الثالث، \"محاولة إصلاح سيارة بوغاتي شيرون التي تعاني من خلل في الإشعال\"، بواسطة مات أرمسترونغ MK2، مع أكثر من 197 ألف إعجاب.",
+      "texto_zh": "排名第三的是Mat Armstrong MK2的《尝试修复失火的布加迪Chiron》，获得了超过19.7万个赞。",
+      "texto_ko": "3위는 19만 7천 개 이상의 '좋아요'를 받은 Mat Armstrong MK2의 '실화 오류가 있는 부가티 시론을 고치려는 시도'입니다."
+    },
+    {
+      "id": "p2",
+      "texto": "In second place, पड़ोसन ने उड़ाया कच्ची मूली का मज़ाक, बहू ने ऐसे जीती…, by PORTIA AI STORY LITH, with over 298 thousand likes.",
+      "emocion": "agil",
+      "video_id": "J6JUJNHSrww",
+      "puesto": 2,
+      "creador": "PORTIA AI STORY LITH",
+      "cifra": 298756,
+      "categoria": "LIKES",
+      "texto_pt": "Em segundo lugar, \"पड़ोसन ने उड़ाया कच्ची मूली का मज़ाक, बहू ने ऐसे जीती…\" (A vizinha zombou do rabanete cru, a nora venceu assim...), de PORTIA AI STORY LITH, com mais de 298 mil curtidas.",
+      "texto_ar": "في المرتبة الثانية، \"पड़ोसन ने उड़ाया कच्ची मूली का मज़ाक, बहू ने ऐसे जीती…\"، بواسطة بورتيا إيه آي ستوري ليث، مع أكثر من 298 ألف إعجاب.",
+      "texto_zh": "排名第二的是PORTIA AI STORY LITH的《पड़ोसन ने उड़ाया कच्ची मूली का मज़ाक, बहू ने ऐसे जीती…》，获得了超过29.8万个赞。",
+      "texto_ko": "2위는 PORTIA AI STORY LITH의 'पड़ोसन ने उड़ाया कच्ची मूली का मज़ाक, बहू ने ऐसे जीती…'로, 29만 8천 개 이상의 '좋아요'를 받았습니다."
+    },
+    {
+      "id": "p1",
+      "texto": "And number one: Did GTA 6 Finally Fix BLOCKED Car Doors?, by Mr Spring, with over 303 thousand likes.",
+      "emocion": "enfasis",
+      "video_id": "ZFEJNsik7kQ",
+      "puesto": 1,
+      "creador": "Mr Spring",
+      "cifra": 303945,
+      "categoria": "LIKES",
+      "texto_pt": "E o número um: \"O GTA 6 finalmente corrigiu as portas de carro BLOQUEADAS?\", de Mr Spring, com mais de 303 mil curtidas.",
+      "texto_ar": "والرقم واحد: هل أصلحت لعبة GTA 6 أخيرًا أبواب السيارات المحظورة؟، بقلم السيد سبرينغ، مع أكثر من 303 ألف إعجاب.",
+      "texto_zh": "第一名是Mr Spring的《GTA 6终于修复了无法打开的车门了吗？》，获得了超过30.3万个赞。",
+      "texto_ko": "그리고 1위는 Mr Spring의 'GTA 6에서 드디어 막힌 자동차 문을 고쳤나요?'로, 30만 3천 개 이상의 '좋아요'를 받았습니다."
+    },
+    {
+      "id": "cierre",
+      "texto": "The full countdown, from ten to one, is already on the channel. Find it in the description. Hashtag Top 10 RS.",
+      "emocion": "calido",
+      "video_id": "ZFEJNsik7kQ",
+      "solo_fondo": true,
+      "texto_pt": "A contagem regressiva completa, de dez a um, já está no canal. Você encontra na descrição. Hashtag Top 10 RS.",
+      "texto_ar": "العد التنازلي الكامل، من عشرة إلى واحد، موجود بالفعل على القناة. ستجدونه في الوصف. هاشتاغ Top 10 RS.",
+      "texto_zh": "从十到一的完整倒计时已经发布到频道上了。在描述中可以找到。话题标签：Top 10 RS。",
+      "texto_ko": "10부터 1까지의 전체 카운트다운이 이미 채널에 올라와 있습니다. 설명에서 찾아보세요. 해시태그 Top 10 RS."
+    }
+  ],
+  "audios_extra": {
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
+}

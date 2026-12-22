@@ -1,0 +1,30 @@
+{
+ "semana": "2026-W47",
+ "orden": [
+  "canales/top10-redes/proyectos/2026-11-18-en-top10-oceania",
+  "canales/top10-redes/proyectos/2026-11-18-en-top10-asia",
+  "canales/top10-redes/proyectos/2026-11-18-en-top10-africa",
+  "canales/top10-redes/proyectos/2026-11-18-en-top10-europa",
+  "canales/top10-redes/proyectos/2026-11-18-es-top10-america",
+  "canales/top10-redes/proyectos/2026-11-18-en-top10-mundial"
+ ],
+ "playlist": "PLXnwYWmFTcVA",
+ "en_lista": [
+  "MB4Dr5bLWOw",
+  "slmk1GoIIPg",
+  "AEJW2LlQvwE",
+  "Y38McEFiUkc",
+  "ysw8eZJMvRY",
+  "iRfZKLDtiMM"
+ ],
+ "enlazados": [
+  "MB4Dr5bLWOw>slmk1GoIIPg",
+  "slmk1GoIIPg>fin",
+  "MB4Dr5bLWOw>AEJW2LlQvwE",
+  "AEJW2LlQvwE>slmk1GoIIPg",
+  "slmk1GoIIPg>Y38McEFiUkc",
+  "Y38McEFiUkc>ysw8eZJMvRY",
+  "ysw8eZJMvRY>iRfZKLDtiMM",
+  "iRfZKLDtiMM>fin"
+ ]
+}

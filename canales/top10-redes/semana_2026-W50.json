@@ -1,0 +1,31 @@
+{
+ "semana": "2026-W50",
+ "orden": [
+  "canales/top10-redes/proyectos/2026-12-12-en-top10-oceania",
+  "canales/top10-redes/proyectos/2026-12-12-en-top10-asia",
+  "canales/top10-redes/proyectos/2026-12-12-en-top10-africa",
+  "canales/top10-redes/proyectos/2026-12-12-en-top10-europa",
+  "canales/top10-redes/proyectos/2026-12-12-es-top10-america",
+  "canales/top10-redes/proyectos/2026-12-12-en-top10-mundial"
+ ],
+ "playlist": "PLBL-8SLdCEG0",
+ "en_lista": [
+  "MrxAQMipiQw",
+  "AEMrF8DnXbA",
+  "ok56KBgq6NA",
+  "B2kALxZ4-gI",
+  "oZus3l5Jv8g",
+  "oDsCMqv4Gdw"
+ ],
+ "enlazados": [
+  "MrxAQMipiQw>AEMrF8DnXbA",
+  "AEMrF8DnXbA>fin",
+  "AEMrF8DnXbA>ok56KBgq6NA",
+  "ok56KBgq6NA>B2kALxZ4-gI",
+  "B2kALxZ4-gI>fin",
+  "B2kALxZ4-gI>oZus3l5Jv8g",
+  "oZus3l5Jv8g>fin",
+  "oZus3l5Jv8g>oDsCMqv4Gdw",
+  "oDsCMqv4Gdw>fin"
+ ]
+}
