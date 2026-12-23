@@ -60,9 +60,9 @@ google-auth-oauthlib==1.6.0
 google-auth==2.63.7
 googleapis-common-protos==1.76.0
 h11==0.16.0
-httpcore2==2.18.1
+httpcore2==2.18.2
 httplib2==0.22.0
-httpx2==2.18.1
+httpx2==2.18.2
 hyperlink==21.0.0
 idna==3.22
 incremental==24.7.2
@@ -120,7 +120,7 @@ python-dateutil==2.9.0
 python-debian==1.0.1+ubuntu2
 python-magic==0.4.27
 referencing==0.36.2
-regex==2026.12.19
+regex==2026.12.23
 requests-oauthlib==2.0.0
 requests==2.34.2
 rich==13.9.4
