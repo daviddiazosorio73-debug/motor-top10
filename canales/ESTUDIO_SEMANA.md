@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-27 05:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-27 06:29 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,8 +7,7 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 | Fecha | Video | ① Comentario | ② Pantalla final | ③ Subtítulos | ④ 4K |
 |---|---|---|---|---|---|
-| dom 20 | [Top 10 América: lo más visto, comentado y con más likes | Se](https://youtu.be/soUaPgFYDak) | [fijar](https://studio.youtube.com/video/soUaPgFYDak/comments) | [editar](https://studio.youtube.com/video/soUaPgFYDak/edit) | [revisar](https://studio.youtube.com/video/soUaPgFYDak/translations) | sí |
-| dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | — | sí |
+| dom 20 | [Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) | [fijar](https://studio.youtube.com/video/nfQRBrke8IA/comments) | [editar](https://studio.youtube.com/video/nfQRBrke8IA/edit) | [revisar](https://studio.youtube.com/video/nfQRBrke8IA/translations) | sí |
 
 **Escuchar:** [largo: Top 10 World: Most Viewed, Commented & Liked on YouTube | We](https://youtu.be/nfQRBrke8IA) · [Short: Who got 1M likes in 7 days? The most liked #1 in Asia 🏆 #sho](https://youtube.com/shorts/a5L7VCQ8C-s)
 
